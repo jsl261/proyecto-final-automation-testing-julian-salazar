@@ -1,0 +1,6 @@
+pytest
+pytest-selenium
+pytest-html
+requests
+selenium
+webdriver-manager
