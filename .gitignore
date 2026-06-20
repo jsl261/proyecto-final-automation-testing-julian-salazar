@@ -1,7 +1,6 @@
 # Entorno virtual
 venv/
 env/
-ENV/
 
 # Caché de Python
 __pycache__/
@@ -10,14 +9,14 @@ __pycache__/
 # Caché de Pytest
 .pytest_cache/
 
-# Reportes y capturas locales
+# Reportes y logs
 reports/
 screenshots/
 execution.log
 
-# IDEs (VS Code, PyCharm)
+# IDEs
 .vscode/
 .idea/
 
-# Carpetas de drivers (si se descargan localmente)
+# Drivers
 .wdm/
